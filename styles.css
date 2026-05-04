@@ -922,6 +922,18 @@ footer {
   text-transform: uppercase;
 }
 
+.footer-credit {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: #c8d6e5;
+  font-weight: 700;
+}
+
+.footer-credit a {
+  color: #c8d6e5;
+  text-decoration: underline;
+}
+
 /* STRIPE MODAL */
 .modal-overlay {
   position: fixed;

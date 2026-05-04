@@ -40,7 +40,7 @@ function initSnow() {
   for (let i = 0; i < 28; i++) {
     const flake = document.createElement('div');
     flake.classList.add('flake');
-    const size = Math.random() * 3 + 1;
+    const size = Math.random() * 8 + 4;
     flake.style.cssText = `
       width: ${size}px;
       height: ${size}px;
