@@ -5,14 +5,14 @@ const PRODUCTS = {
     id: 'classic',
     name: 'Baklas Classic',
     sub: 'Unisex / Men\'s — Matte Black',
-    price: 29.99,
+    price: 25,
     color: 'classic',
   },
   rosa: {
     id: 'rosa',
     name: 'Baklas Rosa',
     sub: 'Women\'s — Dusty Pink',
-    price: 29.99,
+    price: 25,
     color: 'rosa',
   },
 };
